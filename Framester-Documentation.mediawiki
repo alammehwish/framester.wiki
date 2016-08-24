@@ -113,7 +113,7 @@ DeepKnowNet is a topic-model based on deep-learning. It assigns appropriate word
 
 == CURL commands for Accessing Word Frame Disambiguation API ==
 
-JSON output of the FrameNet framed tagged can be obtained by the following curl command:
+JSON output of the FrameNet frames tagged can be obtained by the following curl command:
 
  curl {URL-to-API} -d "data={Sentence}:{Profile}" -X PUT 
 
