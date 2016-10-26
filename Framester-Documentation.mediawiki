@@ -93,10 +93,10 @@ A safe refactoring of DepecheMood lemmas as WordNet wordsenses. It keeps the moo
 
  SELECT DISTINCT ?frame ?score 
  WHERE { 
- ?synset depmood:AFRAIDscore ?score . 
+ ?synset depmood:HAPPYscore ?score . 
  ?frame skos:closeMatch ?synset . 
  ?frame a fn15schema:Frame . 
- FILTER (?frame = <http://www.ontologydesignpatterns.org/ont/framenet/abox/frame/Fear>)
+ FILTER (?score > 0.8)
  }
 
 == DeepKnowNet ==
